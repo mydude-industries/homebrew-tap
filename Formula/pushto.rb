@@ -4,28 +4,28 @@
 class Pushto < Formula
   desc "Deploy your projects to pushto.host from your terminal"
   homepage "https://pushto.host"
-  version "0.5.4"
+  version "0.6.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mydude-industries/homebrew-tap/releases/download/v0.5.4/pushto-0.5.4-darwin-arm64.tar.gz"
-      sha256 "fa7045ae20d4476101aa321b899eaba473b467fc08f69b6c37fa97480d59c807"
+      url "https://github.com/mydude-industries/homebrew-tap/releases/download/v0.6.0/pushto-0.6.0-darwin-arm64.tar.gz"
+      sha256 "c989928f0ab95d56a470094c4f0df1e05a7872e77a339f42b2e5ec24707ed21b"
     end
     on_intel do
-      url "https://github.com/mydude-industries/homebrew-tap/releases/download/v0.5.4/pushto-0.5.4-darwin-amd64.tar.gz"
-      sha256 "49289a3a4f046c8394d299b226daeeea4b7008d88289285e9085a1d47393f394"
+      url "https://github.com/mydude-industries/homebrew-tap/releases/download/v0.6.0/pushto-0.6.0-darwin-amd64.tar.gz"
+      sha256 "17d0f4f6fd2a04ad1b8202577c897d9cdea19388c05b95384b42d66f6959ac50"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mydude-industries/homebrew-tap/releases/download/v0.5.4/pushto-0.5.4-linux-arm64.tar.gz"
-      sha256 "fa47796151f4cb7506c7a432262e8602d6a95a8eed5d2eb62038f66f619f4005"
+      url "https://github.com/mydude-industries/homebrew-tap/releases/download/v0.6.0/pushto-0.6.0-linux-arm64.tar.gz"
+      sha256 "582f3bbf347e0527f430ce6e93b9f3e78f696303f441789808141eed699b2c70"
     end
     on_intel do
-      url "https://github.com/mydude-industries/homebrew-tap/releases/download/v0.5.4/pushto-0.5.4-linux-amd64.tar.gz"
-      sha256 "40b256efde8a2c531173692cfeebb0a92f93097eb356164ad10abc0fd009bbe1"
+      url "https://github.com/mydude-industries/homebrew-tap/releases/download/v0.6.0/pushto-0.6.0-linux-amd64.tar.gz"
+      sha256 "79d6f62525d607fdb6092c877a00f5dd0b5f8f3ff61f517bd56ac7c8fa3be2ff"
     end
   end
 
